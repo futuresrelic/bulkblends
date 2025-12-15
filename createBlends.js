@@ -1,13 +1,31 @@
+/*
+ * ⚠️  DEPRECATED - This file is kept for reference only
+ *
+ * Please use the new CLI tool instead:
+ *   node src/cli.js create -f blends.csv
+ *
+ * See README.md for full documentation
+ */
+
 import { Api, JsonRpc, RpcError } from 'eosjs';
 import { JsSignatureProvider } from 'eosjs/dist/eosjs-jssig.js';
 import fetch from 'node-fetch';
 import { TextDecoder, TextEncoder } from 'util';
 import csv from 'csv-parser';
 import fs from 'fs';
+import dotenv from 'dotenv';
 
-const privateKeys = ['5JE92EC8h77CFGCuoAnG35EBypfqgitCgJvmXUjiLdbV56XUV7b'];
+dotenv.config();
+
+if (!process.env.WAX_PRIVATE_KEY) {
+  console.error('ERROR: WAX_PRIVATE_KEY not found in .env file');
+  console.error('Please create a .env file based on .env.example');
+  process.exit(1);
+}
+
+const privateKeys = [process.env.WAX_PRIVATE_KEY];
 const signatureProvider = new JsSignatureProvider(privateKeys);
-const rpc = new JsonRpc('https://api.waxsweden.org', { fetch });
+const rpc = new JsonRpc(process.env.WAX_RPC_ENDPOINT || 'https://api.waxsweden.org', { fetch });
 const api = new Api({ rpc, signatureProvider, textDecoder: new TextDecoder(), textEncoder: new TextEncoder() });
 
 async function createBlend(blendData) {
