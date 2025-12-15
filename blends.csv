@@ -1,0 +1,774 @@
+authorized_account,name,collection_name,ingredients,rolls,start_time,end_time,max_uses,display_data,security_id,is_hidden,category,account_limit,account_limit_cooldown
+futuresrelic,Mythic Mosaic #07,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217699}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247024}]","[{""odds"": 1, ""results"": [{""template_id"": 251316}]}]",1722621600,0,0,"{
+  ""name"": ""Mythic Mosaic #07"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Mythic Mosaic #06,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217700}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247024}]","[{""odds"": 1, ""results"": [{""template_id"": 251307}]}]",1722621600,0,0,"{
+  ""name"": ""Mythic Mosaic #06"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Mythic Mosaic #05,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217695}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247024}]","[{""odds"": 1, ""results"": [{""template_id"": 251306}]}]",1722621600,0,0,"{
+  ""name"": ""Mythic Mosaic #05"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Mythic Mosaic #04,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217694}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247024}]","[{""odds"": 1, ""results"": [{""template_id"": 251294}]}]",1722621600,0,0,"{
+  ""name"": ""Mythic Mosaic #04"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Mythic Mosaic #03,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217682}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247024}]","[{""odds"": 1, ""results"": [{""template_id"": 251292}]}]",1722621600,0,0,"{
+  ""name"": ""Mythic Mosaic #03"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Mythic Mosaic #02,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217680}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247024}]","[{""odds"": 1, ""results"": [{""template_id"": 251285}]}]",1722621600,0,0,"{
+  ""name"": ""Mythic Mosaic #02"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Mythic Mosaic #01,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217679}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247024}]","[{""odds"": 1, ""results"": [{""template_id"": 251276}]}]",1722621600,0,0,"{
+  ""name"": ""Mythic Mosaic #01"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Legendary Mosaic #07,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217592}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247023}]","[{""odds"": 1, ""results"": [{""template_id"": 251315}]}]",1722621600,0,0,"{
+  ""name"": ""Legendary Mosaic #07"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Legendary Mosaic #06,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217591}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247023}]","[{""odds"": 1, ""results"": [{""template_id"": 251308}]}]",1722621600,0,0,"{
+  ""name"": ""Legendary Mosaic #06"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Legendary Mosaic #05,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217590}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247023}]","[{""odds"": 1, ""results"": [{""template_id"": 251304}]}]",1722621600,0,0,"{
+  ""name"": ""Legendary Mosaic #05"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Legendary Mosaic #04,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217589}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247023}]","[{""odds"": 1, ""results"": [{""template_id"": 251295}]}]",1722621600,0,0,"{
+  ""name"": ""Legendary Mosaic #04"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Legendary Mosaic #03,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217588}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247023}]","[{""odds"": 1, ""results"": [{""template_id"": 251291}]}]",1722621600,0,0,"{
+  ""name"": ""Legendary Mosaic #03"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Legendary Mosaic #02,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217586}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247023}]","[{""odds"": 1, ""results"": [{""template_id"": 251286}]}]",1722621600,0,0,"{
+  ""name"": ""Legendary Mosaic #02"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Legendary Mosaic #01,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217585}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247023}]","[{""odds"": 1, ""results"": [{""template_id"": 251274}]}]",1722621600,0,0,"{
+  ""name"": ""Legendary Mosaic #01"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Epic Mosaic #07,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217584}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247022}]","[{""odds"": 1, ""results"": [{""template_id"": 251313}]}]",1722621600,0,0,"{
+  ""name"": ""Epic Mosaic #07"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Epic Mosaic #06,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217583}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247022}]","[{""odds"": 1, ""results"": [{""template_id"": 251309}]}]",1722621600,0,0,"{
+  ""name"": ""Epic Mosaic #06"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Epic Mosaic #05,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217581}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247022}]","[{""odds"": 1, ""results"": [{""template_id"": 251302}]}]",1722621600,0,0,"{
+  ""name"": ""Epic Mosaic #05"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Epic Mosaic #04,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217579}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247022}]","[{""odds"": 1, ""results"": [{""template_id"": 251296}]}]",1722621600,0,0,"{
+  ""name"": ""Epic Mosaic #04"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Epic Mosaic #03,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217578}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247022}]","[{""odds"": 1, ""results"": [{""template_id"": 251290}]}]",1722621600,0,0,"{
+  ""name"": ""Epic Mosaic #03"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Epic Mosaic #02,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217577}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247022}]","[{""odds"": 1, ""results"": [{""template_id"": 251287}]}]",1722621600,0,0,"{
+  ""name"": ""Epic Mosaic #02"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Epic Mosaic #01,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217575}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247022}]","[{""odds"": 1, ""results"": [{""template_id"": 251273}]}]",1722621600,0,0,"{
+  ""name"": ""Epic Mosaic #01"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Rare Mosaic #07,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217573}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247021}]","[{""odds"": 1, ""results"": [{""template_id"": 251312}]}]",1722621600,0,0,"{
+  ""name"": ""Rare Mosaic #07"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Rare Mosaic #06,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217572}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247021}]","[{""odds"": 1, ""results"": [{""template_id"": 251310}]}]",1722621600,0,0,"{
+  ""name"": ""Rare Mosaic #06"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Rare Mosaic #05,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217571}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247021}]","[{""odds"": 1, ""results"": [{""template_id"": 251301}]}]",1722621600,0,0,"{
+  ""name"": ""Rare Mosaic #05"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Rare Mosaic #04,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217570}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247021}]","[{""odds"": 1, ""results"": [{""template_id"": 251299}]}]",1722621600,0,0,"{
+  ""name"": ""Rare Mosaic #04"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Rare Mosaic #03,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217569}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247021}]","[{""odds"": 1, ""results"": [{""template_id"": 251289}]}]",1722621600,0,0,"{
+  ""name"": ""Rare Mosaic #03"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Rare Mosaic #02,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217568}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247021}]","[{""odds"": 1, ""results"": [{""template_id"": 251288}]}]",1722621600,0,0,"{
+  ""name"": ""Rare Mosaic #02"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Rare Mosaic #01,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217567}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247021}]","[{""odds"": 1, ""results"": [{""template_id"": 251271}]}]",1722621600,0,0,"{
+  ""name"": ""Rare Mosaic #01"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Common Mosaic #07,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217566}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247020}]","[{""odds"": 1, ""results"": [{""template_id"": 251260}]}]",1722621600,0,0,"{
+  ""name"": ""Common Mosaic #07"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Common Mosaic #06,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217564}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247020}]","[{""odds"": 1, ""results"": [{""template_id"": 251258}]}]",1722621600,0,0,"{
+  ""name"": ""Common Mosaic #06"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Common Mosaic #05,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217561}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247020}]","[{""odds"": 1, ""results"": [{""template_id"": 251251}]}]",1722621600,0,0,"{
+  ""name"": ""Common Mosaic #05"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Common Mosaic #04,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217559}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247020}]","[{""odds"": 1, ""results"": [{""template_id"": 251246}]}]",1722621600,0,0,"{
+  ""name"": ""Common Mosaic #04"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Common Mosaic #03,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217558}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247020}]","[{""odds"": 1, ""results"": [{""template_id"": 251243}]}]",1722621600,0,0,"{
+  ""name"": ""Common Mosaic #03"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Common Mosaic #02,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217557}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247020}]","[{""odds"": 1, ""results"": [{""template_id"": 251242}]}]",1722621600,0,0,"{
+  ""name"": ""Common Mosaic #02"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Common Mosaic #01,futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217556}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 247020}]","[{""odds"": 1, ""results"": [{""template_id"": 251241}]}]",1722621600,0,0,"{
+  ""name"": ""Common Mosaic #01"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Chapter Markers,0,0
+futuresrelic,Sketch [p.1 to p. 26],futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 288951}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217746}]","[{""odds"": 1, ""results"": [{""template_id"": 288903}]},
+  {""odds"": 1, ""results"": [{""template_id"": 288904}]},
+  {""odds"": 1, ""results"": [{""template_id"": 288905}]},
+  {""odds"": 1, ""results"": [{""template_id"": 288906}]},
+  {""odds"": 1, ""results"": [{""template_id"": 288907}]},
+  {""odds"": 1, ""results"": [{""template_id"": 288908}]},
+  {""odds"": 1, ""results"": [{""template_id"": 288909}]},
+  {""odds"": 1, ""results"": [{""template_id"": 288910}]},
+  {""odds"": 1, ""results"": [{""template_id"": 288912}]},
+  {""odds"": 1, ""results"": [{""template_id"": 288913}]},
+  {""odds"": 1, ""results"": [{""template_id"": 288914}]},
+  {""odds"": 1, ""results"": [{""template_id"": 288915}]},
+  {""odds"": 1, ""results"": [{""template_id"": 288916}]},
+  {""odds"": 1, ""results"": [{""template_id"": 288917}]},
+  {""odds"": 1, ""results"": [{""template_id"": 288918}]},
+  {""odds"": 1, ""results"": [{""template_id"": 288919}]},
+  {""odds"": 1, ""results"": [{""template_id"": 288920}]},
+  {""odds"": 1, ""results"": [{""template_id"": 581871}]},
+  {""odds"": 1, ""results"": [{""template_id"": 581872}]},
+  {""odds"": 1, ""results"": [{""template_id"": 581873}]},
+  {""odds"": 1, ""results"": [{""template_id"": 581874}]},
+  {""odds"": 1, ""results"": [{""template_id"": 581875}]},
+  {""odds"": 1, ""results"": [{""template_id"": 581876}]},
+  {""odds"": 1, ""results"": [{""template_id"": 581877}]},
+  {""odds"": 1, ""results"": [{""template_id"": 581878}]},
+  {""odds"": 1, ""results"": [{""template_id"": 581879}]}]
+",1722621600,0,0,"{
+  ""name"": ""Sketch [p.1 to p. 26]"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Sketches,0,0
+futuresrelic,Sketch [p.18 to p.26],futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 288951}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217746}]","[{""odds"": 1, ""results"": [{""template_id"": 581871}]},
+  {""odds"": 1, ""results"": [{""template_id"": 581872}]},
+  {""odds"": 1, ""results"": [{""template_id"": 581873}]},
+  {""odds"": 1, ""results"": [{""template_id"": 581874}]},
+  {""odds"": 1, ""results"": [{""template_id"": 581875}]},
+  {""odds"": 1, ""results"": [{""template_id"": 581876}]},
+  {""odds"": 1, ""results"": [{""template_id"": 581877}]},
+  {""odds"": 1, ""results"": [{""template_id"": 581878}]},
+  {""odds"": 1, ""results"": [{""template_id"": 581879}]}]",1722621600,0,0,"{
+  ""name"": ""Sketch [p.18 to p.26]"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Sketches,0,0
+futuresrelic,Sketch [p.1 to p.17],futuresrelic,"[{""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 288951}, {""amount"": 1, ""collection_name"": ""futuresrelic"", ""template_id"": 217746}]","[{""odds"": 1, ""results"": [{""template_id"": 288903}]},
+  {""odds"": 1, ""results"": [{""template_id"": 288904}]},
+  {""odds"": 1, ""results"": [{""template_id"": 288905}]},
+  {""odds"": 1, ""results"": [{""template_id"": 288906}]},
+  {""odds"": 1, ""results"": [{""template_id"": 288907}]},
+  {""odds"": 1, ""results"": [{""template_id"": 288908}]},
+  {""odds"": 1, ""results"": [{""template_id"": 288909}]},
+  {""odds"": 1, ""results"": [{""template_id"": 288910}]},
+  {""odds"": 1, ""results"": [{""template_id"": 288912}]},
+  {""odds"": 1, ""results"": [{""template_id"": 288913}]},
+  {""odds"": 1, ""results"": [{""template_id"": 288914}]},
+  {""odds"": 1, ""results"": [{""template_id"": 288915}]},
+  {""odds"": 1, ""results"": [{""template_id"": 288916}]},
+  {""odds"": 1, ""results"": [{""template_id"": 288917}]},
+  {""odds"": 1, ""results"": [{""template_id"": 288918}]},
+  {""odds"": 1, ""results"": [{""template_id"": 288919}]},
+  {""odds"": 1, ""results"": [{""template_id"": 288920}]}]
+",1722621600,0,0,"{
+  ""name"": ""Sketch [p.1 to p.17]"",
+  ""image"": """",
+  ""video"": """",
+  ""description"": """",
+  ""animation"": {
+    ""result"": {
+      ""type"": ""flying"",
+      ""data"": {
+        ""name_format"": ""%data.name%""
+      }
+    },
+    ""drawing"": {
+      ""type"": ""video"",
+      ""data"": {},
+      ""bg_color"": ""#000000""
+    }
+  }
+}",0,1,Sketches,0,0
