@@ -2,8 +2,38 @@
 
 Automated bulk creation and deletion of NeftyBlocks blends for the WAX Blockchain.
 
+## 🌐 Web Dashboard (NEW!)
+
+**No command line needed!** Access the beautiful web interface:
+
+- 📤 **Drag & drop CSV upload**
+- 👁️ **Visual blend preview** with validation
+- ▶️ **One-click execution** with real-time progress
+- 📊 **Live progress tracking** and logs
+- 📱 **Mobile responsive** design
+- 🎨 **Modern, intuitive UI**
+
+### Quick Start Web App
+
+```bash
+npm install
+npm start
+# Open http://localhost:3000
+```
+
+**Deploy to Railway:** See [DEPLOYMENT.md](DEPLOYMENT.md) for one-click cloud deployment!
+
 ## Features
 
+### Web Dashboard
+- **Drag & Drop Upload**: Simply drop your CSV file
+- **Visual Preview**: See all blends before creating
+- **Real-time Progress**: Watch blends being created live
+- **Dry-Run Mode**: Test without executing transactions
+- **Log Viewer**: Browse success/error logs in the UI
+- **Delete Manager**: Bulk delete with visual confirmation
+
+### CLI Tool
 - **Bulk Creation**: Create multiple blends from a CSV configuration file
 - **Bulk Deletion**: Delete blends by ID range
 - **Preview Mode**: Preview blends before creation

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WAX Bulk Blends Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>🎨 WAX Bulk Blends</h1>
+                <p>Manage your NeftyBlocks blends with ease</p>
+            </div>
+            <button id="testConnectionBtn" class="btn btn-outline">
+                Test Connection
+            </button>
+        </header>
+
+        <!-- Navigation Tabs -->
+        <div class="tabs">
+            <button class="tab-btn active" data-tab="upload">Upload & Preview</button>
+            <button class="tab-btn" data-tab="delete">Delete Blends</button>
+            <button class="tab-btn" data-tab="logs">View Logs</button>
+        </div>
+
+        <!-- Upload & Preview Tab -->
+        <div id="upload-tab" class="tab-content active">
+            <div class="upload-section">
+                <div class="upload-box" id="uploadBox">
+                    <div class="upload-icon">📤</div>
+                    <h3>Drop your CSV file here</h3>
+                    <p>or click to browse</p>
+                    <input type="file" id="fileInput" accept=".csv" hidden>
+                </div>
+                <button id="uploadBtn" class="btn btn-primary" style="display:none; margin-top: 20px;">
+                    Upload & Preview
+                </button>
+            </div>
+
+            <!-- Preview Section -->
+            <div id="previewSection" style="display:none;">
+                <div class="stats-cards">
+                    <div class="stat-card">
+                        <div class="stat-value" id="totalBlends">0</div>
+                        <div class="stat-label">Total Blends</div>
+                    </div>
+                    <div class="stat-card success">
+                        <div class="stat-value" id="validBlends">0</div>
+                        <div class="stat-label">Valid</div>
+                    </div>
+                    <div class="stat-card error">
+                        <div class="stat-value" id="invalidBlends">0</div>
+                        <div class="stat-label">Invalid</div>
+                    </div>
+                </div>
+
+                <div class="action-buttons">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="dryRunCheckbox">
+                        <span>Dry Run (Preview Only)</span>
+                    </label>
+                    <button id="createBlendsBtn" class="btn btn-success">
+                        🚀 Create Blends
+                    </button>
+                </div>
+
+                <div id="blendsPreview" class="blends-grid"></div>
+            </div>
+
+            <!-- Progress Section -->
+            <div id="progressSection" style="display:none;">
+                <div class="progress-container">
+                    <h3>Creating Blends...</h3>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <div class="progress-text" id="progressText">0 / 0</div>
+                </div>
+                <div id="progressLog" class="progress-log"></div>
+            </div>
+        </div>
+
+        <!-- Delete Tab -->
+        <div id="delete-tab" class="tab-content">
+            <div class="delete-section">
+                <h2>Delete Blends by ID Range</h2>
+                <p class="warning-text">⚠️ This action cannot be undone!</p>
+
+                <div class="form-group">
+                    <label>Start Blend ID</label>
+                    <input type="number" id="startIdInput" class="input" placeholder="e.g., 100">
+                </div>
+
+                <div class="form-group">
+                    <label>End Blend ID</label>
+                    <input type="number" id="endIdInput" class="input" placeholder="e.g., 110">
+                </div>
+
+                <div class="form-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="deleteDryRunCheckbox">
+                        <span>Dry Run (Preview Only)</span>
+                    </label>
+                </div>
+
+                <button id="deleteBlendsBtn" class="btn btn-danger">
+                    🗑️ Delete Blends
+                </button>
+            </div>
+
+            <!-- Delete Progress -->
+            <div id="deleteProgressSection" style="display:none;">
+                <div class="progress-container">
+                    <h3>Deleting Blends...</h3>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="deleteProgressFill"></div>
+                    </div>
+                    <div class="progress-text" id="deleteProgressText">0 / 0</div>
+                </div>
+                <div id="deleteProgressLog" class="progress-log"></div>
+            </div>
+        </div>
+
+        <!-- Logs Tab -->
+        <div id="logs-tab" class="tab-content">
+            <div class="logs-section">
+                <h2>Operation Logs</h2>
+                <button id="refreshLogsBtn" class="btn btn-outline">🔄 Refresh Logs</button>
+
+                <div class="logs-container">
+                    <div class="log-section">
+                        <h3>✅ Success Log</h3>
+                        <pre id="successLog" class="log-box">Loading...</pre>
+                    </div>
+                    <div class="log-section">
+                        <h3>❌ Error Log</h3>
+                        <pre id="errorLog" class="log-box">Loading...</pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Results Modal -->
+        <div id="resultsModal" class="modal">
+            <div class="modal-content">
+                <h2 id="modalTitle">Operation Complete</h2>
+                <div id="modalStats" class="modal-stats"></div>
+                <button id="closeModalBtn" class="btn btn-primary">Close</button>
+            </div>
+        </div>
+
+        <!-- Toast Notifications -->
+        <div id="toastContainer" class="toast-container"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
